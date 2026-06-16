@@ -1,0 +1,16 @@
+{
+  "name": "parking-management-system",
+  "version": "1.0.0",
+  "description": "停车场智能管理系统",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../admin && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "build:admin": "cd admin && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["parking", "management", "iot"],
+  "author": "",
+  "license": "MIT"
+}

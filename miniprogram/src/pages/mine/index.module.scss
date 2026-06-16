@@ -1,0 +1,294 @@
+@use '@/styles/variables.scss' as *;
+
+.pageContainer {
+  min-height: 100vh;
+}
+
+.userCard {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-xl * 1.5 $spacing-lg;
+  margin: -$page-padding $page-padding $spacing-lg;
+  border-radius: 0 0 $radius-xl $radius-xl;
+  color: $color-text-white;
+  box-shadow: 0 8rpx 32rpx rgba(22, 119, 255, 0.3);
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-lg;
+}
+
+.avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: $radius-round;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60rpx;
+  border: 4rpx solid rgba(255, 255, 255, 0.3);
+}
+
+.userDetail {
+  flex: 1;
+}
+
+.userName {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  margin-bottom: $spacing-xs;
+}
+
+.userPhone {
+  font-size: $font-size-sm;
+  opacity: 0.8;
+}
+
+.monthlyBadge {
+  padding: $spacing-xs $spacing-md;
+  background: rgba(255, 215, 0, 0.2);
+  border-radius: $radius-xs;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: #FFD700;
+  margin-top: $spacing-sm;
+  display: inline-block;
+}
+
+.menuList {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  margin-bottom: $spacing-lg;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  padding: $spacing-lg;
+  border-bottom: 1rpx solid $color-divider;
+  transition: all $transition-base;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}
+
+.menuIcon {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  margin-right: $spacing-md;
+
+  &.vehicle {
+    background: linear-gradient(135deg, #1677FF 0%, #4096FF 100%);
+  }
+
+  &.monthly {
+    background: linear-gradient(135deg, #FF7D00 0%, #FF9A2E 100%);
+  }
+
+  &.message {
+    background: linear-gradient(135deg, #F53F3F 0%, #FF6B6B 100%);
+  }
+
+  &.help {
+    background: linear-gradient(135deg, #00B42A 0%, #36CFC9 100%);
+  }
+
+  &.about {
+    background: linear-gradient(135deg, #722ED1 0%, #9254DE 100%);
+  }
+}
+
+.menuContent {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menuText {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}
+
+.menuArrow {
+  font-size: 32rpx;
+  color: $color-text-tertiary;
+}
+
+.badge {
+  min-width: 36rpx;
+  height: 36rpx;
+  padding: 0 12rpx;
+  background: $color-error;
+  color: $color-text-white;
+  font-size: $font-size-xs;
+  border-radius: $radius-round;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: $spacing-sm;
+}
+
+.monthlyCard {
+  background: linear-gradient(135deg, #FF7D00 0%, #FF9A2E 100%);
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-lg;
+  color: $color-text-white;
+  box-shadow: 0 4rpx 20rpx rgba(255, 125, 0, 0.3);
+}
+
+.monthlyHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-md;
+}
+
+.monthlyTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.monthlyStatus {
+  padding: $spacing-xs $spacing-md;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: $radius-xs;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.monthlyInfo {
+  display: flex;
+  justify-content: space-between;
+}
+
+.monthlyItem {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.monthlyLabel {
+  font-size: $font-size-sm;
+  opacity: 0.8;
+}
+
+.monthlyValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+}
+
+.sectionTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+}
+
+.vehicleList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin-bottom: $spacing-lg;
+}
+
+.vehicleCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.vehicleInfo {
+  flex: 1;
+}
+
+.vehiclePlate {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+}
+
+.vehicleOwner {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.vehicleTag {
+  padding: $spacing-xs $spacing-md;
+  background: rgba(22, 119, 255, 0.1);
+  color: $color-primary;
+  border-radius: $radius-xs;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.addBtn {
+  @include button-reset;
+  width: 100%;
+  height: $button-height-md;
+  background: $color-bg-card;
+  border: 2rpx dashed $color-border;
+  border-radius: $radius-lg;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-lg;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.emptyState {
+  text-align: center;
+  padding: $spacing-xl * 2;
+}
+
+.emptyIcon {
+  font-size: 80rpx;
+  margin-bottom: $spacing-md;
+  opacity: 0.5;
+}
+
+.emptyText {
+  font-size: $font-size-md;
+  color: $color-text-tertiary;
+}
+
+.logoutBtn {
+  @include button-reset;
+  width: 100%;
+  height: $button-height-md;
+  background: $color-bg-card;
+  border: 2rpx solid $color-error;
+  color: $color-error;
+  border-radius: $radius-button;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  margin-top: $spacing-xl;
+
+  &:active {
+    opacity: 0.8;
+    background: rgba(245, 63, 63, 0.05);
+  }
+}

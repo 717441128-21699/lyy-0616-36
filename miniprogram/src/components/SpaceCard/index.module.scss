@@ -1,0 +1,97 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  border: 2rpx solid $color-border;
+  transition: all $transition-base;
+
+  &:active {
+    transform: scale(0.98);
+  }
+
+  &.selected {
+    border-color: $color-primary;
+    background: rgba(22, 119, 255, 0.05);
+  }
+
+  &.available {
+    border-color: $color-success;
+    background: rgba(0, 180, 42, 0.05);
+  }
+
+  &.occupied {
+    border-color: $color-error;
+    background: rgba(245, 63, 63, 0.05);
+    opacity: 0.7;
+  }
+
+  &.booked {
+    border-color: $color-warning;
+    background: rgba(255, 125, 0, 0.05);
+    opacity: 0.7;
+  }
+
+  &.maintenance {
+    border-color: $color-text-disabled;
+    background: rgba(201, 205, 212, 0.1);
+    opacity: 0.5;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-sm;
+}
+
+.spaceNumber {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.statusBadge {
+  padding: 4rpx 16rpx;
+  border-radius: $radius-xs;
+
+  &.available {
+    background: $color-success;
+  }
+
+  &.occupied {
+    background: $color-error;
+  }
+
+  &.booked {
+    background: $color-warning;
+  }
+
+  &.maintenance {
+    background: $color-text-disabled;
+  }
+}
+
+.statusText {
+  font-size: $font-size-xs;
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.details {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.typeTag {
+  padding: 4rpx 12rpx;
+  background: $color-tag-bg;
+  border-radius: $radius-xs;
+}
+
+.typeText {
+  font-size: $font-size-xs;
+  color: $color-tag-text;
+}

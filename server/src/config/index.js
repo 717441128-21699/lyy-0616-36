@@ -1,0 +1,11 @@
+module.exports = {
+  PORT: 3000,
+  JWT_SECRET: 'parking-management-system-secret-key-2024',
+  JWT_EXPIRES_IN: '7d',
+  HOURLY_RATE: 5,
+  MAX_DAILY_RATE: 50,
+  OVERNIGHT_THRESHOLD_HOURS: 12,
+  MONTHLY_FEE: 300,
+  BOOKING_LOCK_MINUTES: 30,
+  SIMULATION_INTERVAL: 5000
+};
